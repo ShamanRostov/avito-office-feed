@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Ads formatVersion="3" target="Avito.ru">
+  <Ad>
+    <Description><![CDATA[Аренда офиса 36 м² от собственника. Ростов-на-Дону, проспект Будённовский, 80, 3-й этаж административного здания.
+
+32 400 ₽ в месяц за весь офис (900 ₽/м²). Коммунальные платежи включены.
+
+В офисе две зоны: открытая рабочая часть и отдельный кабинет со стеклянной перегородкой. В обеих зонах есть окна. Офис с отделкой, сдаётся без мебели. Парковка на улице.
+
+Напишите в чат Авито, чтобы договориться о просмотре.]]></Description>
+    <Id>rostov-budennovskiy-80-office-36</Id>
+    <ListingFee>Package</ListingFee>
+    <AdStatus>Free</AdStatus>
+    <Address>Ростовская область, Ростов-на-Дону, Будённовский проспект, 80</Address>
+    <Category>Коммерческая недвижимость</Category>
+    <Title>Офис 36 м² с отдельным кабинетом</Title>
+    <Price>32400</Price>
+    <OperationType>Сдам</OperationType>
+    <ObjectType>Офисное помещение</ObjectType>
+    <OfficeType>Помещение под офис</OfficeType>
+    <PropertyRights>Собственник</PropertyRights>
+    <Floor>3</Floor>
+    <Layout>
+      <Option>Кабинетная</Option>
+      <Option>Открытая</Option>
+    </Layout>
+    <Square>36</Square>
+    <Decoration>Офисная</Decoration>
+    <BuildingType>Административное здание</BuildingType>
+    <ParkingType>На улице</ParkingType>
+    <RentalType>Прямая</RentalType>
+    <LeasePriceOptions>
+      <Option>Коммунальные услуги включены</Option>
+    </LeasePriceOptions>
+    <PriceType>в месяц</PriceType>
+    <Images>
+      <Image url="https://shamanrostov.github.io/avito-office-feed/photos/01-office-overview.png"/>
+      <Image url="https://shamanrostov.github.io/avito-office-feed/photos/02-glass-cabinet.png"/>
+      <Image url="https://shamanrostov.github.io/avito-office-feed/photos/03-office-reverse.png"/>
+    </Images>
+  </Ad>
+</Ads>
